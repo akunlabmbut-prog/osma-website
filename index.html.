@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OSMA | Ma'had Al Wafa</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8f6ef;
+      color: #292719;
+    }
+
+    header {
+      background: #292719;
+      color: #e6c65a;
+      padding: 22px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .hero {
+      padding: 100px 8%;
+      background: #393522;
+      color: white;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 38px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      color: #e6d9ae;
+      line-height: 1.7;
+    }
+
+    .section {
+      padding: 55px 8%;
+      text-align: center;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 15px;
+      margin-top: 25px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px 12px;
+      border-radius: 12px;
+      border: 1px solid #e7dfc9;
+    }
+
+    footer {
+      background: #292719;
+      color: white;
+      text-align: center;
+      padding: 22px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h2>OSMA</h2>
+    <span>معهد الوفاء</span>
+  </header>
+
+  <section class="hero">
+    <h1>Organisasi Santri Ma'had Al Wafa</h1>
+    <p>Berilmu • Berakhlak • Berorganisasi</p>
+  </section>
+
+  <section class="section">
+    <h2>Selamat Datang</h2>
+    <p>Website resmi Organisasi Santri Ma'had Al Wafa.</p>
+
+    <div class="cards">
+      <div class="card">Profil OSMA</div>
+      <div class="card">Kepengurusan</div>
+      <div class="card">Divisi</div>
+      <div class="card">Program Kerja</div>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 OSMA - Ponpes Al Wafa
+  </footer>
+</body>
+</html>
